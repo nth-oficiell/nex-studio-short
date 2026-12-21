@@ -4,7 +4,7 @@ Vidéo verticale de promotion pour le serveur Discord **Glow Bots ✨** : des gr
 
 - **Fichier** : `nex_studio_short.mp4` — 1080×1920 (9:16), 30 i/s, 35,2 s, H.264 + AAC
 - **Lien raw** : https://raw.githubusercontent.com/nth-oficiell/nex-studio-short/main/nex_studio_short.mp4
-- **CDN (lecture directe, version Glow Bots)** : https://cdn.jsdelivr.net/gh/nth-oficiell/nex-studio-short@cbea45ec928ca1cb859c32a8008732fd4915ab05/nex_studio_short.mp4
+- **CDN (lecture directe, version icône Glow Bots)** : https://cdn.jsdelivr.net/gh/nth-oficiell/nex-studio-short@b4cbed12c613c9ac159d70baa9bda7581fc42344/nex_studio_short.mp4
   (le lien `@main` du CDN se met à jour après expiration de son cache)
 
 ## Contenu de la vidéo
@@ -16,6 +16,7 @@ Vidéo verticale de promotion pour le serveur Discord **Glow Bots ✨** : des gr
 
 ## Version 4
 - Nouveau nom : Glow Bots (voix, titres, pied de page).
+- Nouvelle icône : le cristal lumineux animé du serveur Glow Bots (extrait du GIF Discord, phase lumineuse).
 - Voix off dynamique, prononciation corrigée (« bots », « giveaways », « Glow Bots »).
 - Vidéo animée : bandeaux défilants, particules, reflets, confettis, transitions, sous-titres karaoké surlignés.
 - Musique entraînante (128 BPM, arpèges, batterie complète).
@@ -26,4 +27,4 @@ Vidéo verticale de promotion pour le serveur Discord **Glow Bots ✨** : des gr
 
 ## Sources
 - `video/` : scripts Python (voix off edge-tts en blocs, mixage audio, rendu PIL + ffmpeg)
-- `assets/` : polices, icône du serveur
+- `assets/` : polices, icône animée du serveur (`glow_icon.gif`)
