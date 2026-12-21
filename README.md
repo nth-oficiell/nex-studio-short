@@ -4,7 +4,8 @@ Vidéo verticale de promotion pour le serveur Discord **Glow Bots ✨** : des gr
 
 - **Fichier** : `nex_studio_short.mp4` — 1080×1920 (9:16), 30 i/s, 35,2 s, H.264 + AAC
 - **Lien raw** : https://raw.githubusercontent.com/nth-oficiell/nex-studio-short/main/nex_studio_short.mp4
-- **CDN (lecture directe)** : https://cdn.jsdelivr.net/gh/nth-oficiell/nex-studio-short@main/nex_studio_short.mp4
+- **CDN (lecture directe, version Glow Bots)** : https://cdn.jsdelivr.net/gh/nth-oficiell/nex-studio-short@cbea45ec928ca1cb859c32a8008732fd4915ab05/nex_studio_short.mp4
+  (le lien `@main` du CDN se met à jour après expiration de son cache)
 
 ## Contenu de la vidéo
 1. Accroche : « Des gros bots Discord, gratuits… et presque personne ne connaît ça. »
